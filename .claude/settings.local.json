@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(git remote add origin https://github.com/prajjwolpudasaini975-ux/retailflow-sql-analytics.git)",
+      "PowerShell(git add .claude/ README.md data/ diagrams/ docs/ sql/)"
+    ]
+  }
+}
